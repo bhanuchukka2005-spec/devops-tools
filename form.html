@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+        }
+
+        .container {
+            width: 350px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: white;
+            border: 2px solid blue;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+            color: blue;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid gray;
+            box-sizing: border-box;
+        }
+
+        .gender input {
+            width: auto;
+        }
+
+        button {
+            padding: 10px;
+            margin-top: 15px;
+            width: 48%;
+            background-color: blue;
+            color: white;
+            border: none;
+        }
+
+        button[type="reset"] {
+            background-color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Student Registration</h2>
+
+    <form>
+
+        <label>Student Name:</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Email Address:</label>
+        <input type="email" placeholder="Enter email" required>
+
+        <label>Mobile Number:</label>
+        <input type="tel" placeholder="Enter mobile number" required>
+
+        <label>Gender:</label>
+
+        <div class="gender">
+            <input type="radio" name="gender" value="Male"> Male
+
+            <input type="radio" name="gender" value="Female"> Female
+        </div>
+
+        <label>Date of Birth:</label>
+        <input type="date">
+
+        <label>Select Course:</label>
+
+        <select>
+            <option>Select Course</option>
+            <option>B.Tech CSE</option>
+            <option>B.Tech AI & ML</option>
+            <option>BCA</option>
+            <option>MCA</option>
+        </select>
+
+        <button type="submit">Submit</button>
+
+        <button type="reset">Reset</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
